@@ -247,8 +247,13 @@ export default function Home() {
             <span>Call Us<strong>0301-2522727</strong></span>
           </a>
 
-          <a className="contact-whatsapp" href="https://wa.me/923012522727" target="_blank" rel="noopener noreferrer">
-            <b>◉</b> WhatsApp Us
+          <a
+            className="contact-whatsapp"
+            href="https://wa.me/923162041946"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <b>◉</b> WhatsApp Us: 0316-2041946
           </a>
 
           <a className="contact-call" href="tel:+923012512732">
@@ -279,8 +284,17 @@ export default function Home() {
         <p>© 2026 Ahsan &amp; Brothers. All rights reserved.</p>
 
         <div className="footer-social">
-          <a href="https://wa.me/923012522727" aria-label="WhatsApp">◉</a>
-          <a href="tel:+923012522727" aria-label="Call">☎</a>
+          <a
+            href="https://wa.me/923162041946"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ◉
+          </a>
+          <a href="tel:+923012522727" aria-label="Call">
+            ☎
+          </a>
         </div>
       </footer>
     </main>
